@@ -1,0 +1,7 @@
+﻿  lab 3.3 A.cpp
+  Money.cpp
+  MoneyDerived.cpp
+  MoneyPrivateDerived.cpp
+C:\Users\LOQ\Desktop\ооп\lab 3.3 A\MoneyDerived.cpp(24,16): warning C4244: 'initializing': conversion from 'double' to 'long', possible loss of data
+  Generating Code...
+  lab 3.3 A.vcxproj -> C:\Users\LOQ\Desktop\ооп\lab 3.3 A\x64\Debug\lab 3.3 A.exe
